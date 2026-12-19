@@ -1,0 +1,6228 @@
+{
+  "video": "data/processed/gym_blur_10fps.mp4",
+  "frame_size": [
+    1920,
+    1080
+  ],
+  "fps": 9.99,
+  "duration_sec": 3631.031,
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 209.209,
+      "zones": [
+        {
+          "name": "cable_1",
+          "type": "machine",
+          "polygon": [
+            [
+              3,
+              188
+            ],
+            [
+              258,
+              188
+            ],
+            [
+              258,
+              963
+            ],
+            [
+              3,
+              963
+            ]
+          ],
+          "cls": "cable",
+          "seen": 0.99
+        },
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              361,
+              183
+            ],
+            [
+              620,
+              183
+            ],
+            [
+              620,
+              508
+            ],
+            [
+              361,
+              508
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              269,
+              649
+            ],
+            [
+              849,
+              649
+            ],
+            [
+              849,
+              896
+            ],
+            [
+              269,
+              896
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 0.99
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              594,
+              451
+            ],
+            [
+              745,
+              451
+            ],
+            [
+              745,
+              653
+            ],
+            [
+              594,
+              653
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.93
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              750,
+              185
+            ],
+            [
+              981,
+              185
+            ],
+            [
+              981,
+              516
+            ],
+            [
+              750,
+              516
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              983,
+              484
+            ],
+            [
+              1089,
+              484
+            ],
+            [
+              1089,
+              629
+            ],
+            [
+              983,
+              629
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.72
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              1115,
+              194
+            ],
+            [
+              1308,
+              194
+            ],
+            [
+              1308,
+              504
+            ],
+            [
+              1115,
+              504
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              1365,
+              536
+            ],
+            [
+              1483,
+              536
+            ],
+            [
+              1483,
+              615
+            ],
+            [
+              1365,
+              615
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.88
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1410,
+              235
+            ],
+            [
+              1649,
+              235
+            ],
+            [
+              1649,
+              519
+            ],
+            [
+              1410,
+              519
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 0.88
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1438,
+              512
+            ],
+            [
+              1904,
+              512
+            ],
+            [
+              1904,
+              841
+            ],
+            [
+              1438,
+              841
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.98
+        }
+      ]
+    },
+    {
+      "start_sec": 209.209,
+      "end_sec": 222.222,
+      "zones": []
+    },
+    {
+      "start_sec": 222.222,
+      "end_sec": 682.683,
+      "zones": [
+        {
+          "name": "lat_pulldown_1",
+          "type": "machine",
+          "polygon": [
+            [
+              0,
+              457
+            ],
+            [
+              147,
+              457
+            ],
+            [
+              147,
+              685
+            ],
+            [
+              0,
+              685
+            ]
+          ],
+          "cls": "lat_pulldown",
+          "seen": 0.91
+        },
+        {
+          "name": "cable_1",
+          "type": "machine",
+          "polygon": [
+            [
+              7,
+              3
+            ],
+            [
+              373,
+              3
+            ],
+            [
+              373,
+              747
+            ],
+            [
+              7,
+              747
+            ]
+          ],
+          "cls": "cable",
+          "seen": 0.88
+        },
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              446,
+              0
+            ],
+            [
+              711,
+              0
+            ],
+            [
+              711,
+              339
+            ],
+            [
+              446,
+              339
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              375,
+              491
+            ],
+            [
+              935,
+              491
+            ],
+            [
+              935,
+              713
+            ],
+            [
+              375,
+              713
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 0.99
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              684,
+              282
+            ],
+            [
+              832,
+              282
+            ],
+            [
+              832,
+              487
+            ],
+            [
+              684,
+              487
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              835,
+              0
+            ],
+            [
+              1075,
+              0
+            ],
+            [
+              1075,
+              354
+            ],
+            [
+              835,
+              354
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              1078,
+              330
+            ],
+            [
+              1173,
+              330
+            ],
+            [
+              1173,
+              468
+            ],
+            [
+              1078,
+              468
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.94
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              1208,
+              7
+            ],
+            [
+              1434,
+              7
+            ],
+            [
+              1434,
+              342
+            ],
+            [
+              1208,
+              342
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              1478,
+              387
+            ],
+            [
+              1599,
+              387
+            ],
+            [
+              1599,
+              460
+            ],
+            [
+              1478,
+              460
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.74
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1533,
+              59
+            ],
+            [
+              1784,
+              59
+            ],
+            [
+              1784,
+              366
+            ],
+            [
+              1533,
+              366
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1533,
+              369
+            ],
+            [
+              1919,
+              369
+            ],
+            [
+              1919,
+              719
+            ],
+            [
+              1533,
+              719
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.99
+        }
+      ]
+    },
+    {
+      "start_sec": 682.683,
+      "end_sec": 697.698,
+      "zones": []
+    },
+    {
+      "start_sec": 697.698,
+      "end_sec": 701.702,
+      "zones": []
+    },
+    {
+      "start_sec": 701.702,
+      "end_sec": 717.718,
+      "zones": []
+    },
+    {
+      "start_sec": 717.718,
+      "end_sec": 753.754,
+      "zones": [
+        {
+          "name": "lat_pulldown_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1,
+              348
+            ],
+            [
+              77,
+              348
+            ],
+            [
+              77,
+              577
+            ],
+            [
+              1,
+              577
+            ]
+          ],
+          "cls": "lat_pulldown",
+          "seen": 0.72
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              0,
+              593
+            ],
+            [
+              299,
+              593
+            ],
+            [
+              299,
+              816
+            ],
+            [
+              0,
+              816
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              27,
+              4
+            ],
+            [
+              353,
+              4
+            ],
+            [
+              353,
+              386
+            ],
+            [
+              27,
+              386
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              423,
+              341
+            ],
+            [
+              541,
+              341
+            ],
+            [
+              541,
+              465
+            ],
+            [
+              423,
+              465
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              506,
+              2
+            ],
+            [
+              729,
+              2
+            ],
+            [
+              729,
+              319
+            ],
+            [
+              506,
+              319
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              652,
+              332
+            ],
+            [
+              753,
+              332
+            ],
+            [
+              753,
+              432
+            ],
+            [
+              652,
+              432
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              791,
+              7
+            ],
+            [
+              992,
+              7
+            ],
+            [
+              992,
+              313
+            ],
+            [
+              791,
+              313
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              901,
+              291
+            ],
+            [
+              1241,
+              291
+            ],
+            [
+              1241,
+              585
+            ],
+            [
+              901,
+              585
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 1.0
+        }
+      ]
+    },
+    {
+      "start_sec": 753.754,
+      "end_sec": 772.773,
+      "zones": []
+    },
+    {
+      "start_sec": 772.773,
+      "end_sec": 1175.175,
+      "zones": [
+        {
+          "name": "lat_pulldown_1",
+          "type": "machine",
+          "polygon": [
+            [
+              122,
+              444
+            ],
+            [
+              331,
+              444
+            ],
+            [
+              331,
+              664
+            ],
+            [
+              122,
+              664
+            ]
+          ],
+          "cls": "lat_pulldown",
+          "seen": 0.99
+        },
+        {
+          "name": "cable_1",
+          "type": "machine",
+          "polygon": [
+            [
+              228,
+              3
+            ],
+            [
+              528,
+              3
+            ],
+            [
+              528,
+              708
+            ],
+            [
+              228,
+              708
+            ]
+          ],
+          "cls": "cable",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              629,
+              0
+            ],
+            [
+              876,
+              0
+            ],
+            [
+              876,
+              338
+            ],
+            [
+              629,
+              338
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              533,
+              486
+            ],
+            [
+              1071,
+              486
+            ],
+            [
+              1071,
+              699
+            ],
+            [
+              533,
+              699
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 0.92
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              835,
+              276
+            ],
+            [
+              977,
+              276
+            ],
+            [
+              977,
+              472
+            ],
+            [
+              835,
+              472
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.99
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              996,
+              0
+            ],
+            [
+              1247,
+              0
+            ],
+            [
+              1247,
+              356
+            ],
+            [
+              996,
+              356
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              1238,
+              342
+            ],
+            [
+              1327,
+              342
+            ],
+            [
+              1327,
+              470
+            ],
+            [
+              1238,
+              470
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.81
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              1376,
+              8
+            ],
+            [
+              1629,
+              8
+            ],
+            [
+              1629,
+              349
+            ],
+            [
+              1376,
+              349
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              1452,
+              406
+            ],
+            [
+              1566,
+              406
+            ],
+            [
+              1566,
+              486
+            ],
+            [
+              1452,
+              486
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.89
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1709,
+              407
+            ],
+            [
+              1919,
+              407
+            ],
+            [
+              1919,
+              755
+            ],
+            [
+              1709,
+              755
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.96
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1742,
+              61
+            ],
+            [
+              1919,
+              61
+            ],
+            [
+              1919,
+              386
+            ],
+            [
+              1742,
+              386
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        }
+      ]
+    },
+    {
+      "start_sec": 1175.175,
+      "end_sec": 1182.182,
+      "zones": []
+    },
+    {
+      "start_sec": 1182.182,
+      "end_sec": 1187.187,
+      "zones": []
+    },
+    {
+      "start_sec": 1187.187,
+      "end_sec": 1192.192,
+      "zones": []
+    },
+    {
+      "start_sec": 1192.192,
+      "end_sec": 1214.214,
+      "zones": [
+        {
+          "name": "lat_pulldown_1",
+          "type": "machine",
+          "polygon": [
+            [
+              240,
+              436
+            ],
+            [
+              444,
+              436
+            ],
+            [
+              444,
+              658
+            ],
+            [
+              240,
+              658
+            ]
+          ],
+          "cls": "lat_pulldown",
+          "seen": 0.91
+        },
+        {
+          "name": "cable_1",
+          "type": "machine",
+          "polygon": [
+            [
+              370,
+              2
+            ],
+            [
+              621,
+              2
+            ],
+            [
+              621,
+              689
+            ],
+            [
+              370,
+              689
+            ]
+          ],
+          "cls": "cable",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              748,
+              0
+            ],
+            [
+              981,
+              0
+            ],
+            [
+              981,
+              336
+            ],
+            [
+              748,
+              336
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              629,
+              481
+            ],
+            [
+              1169,
+              481
+            ],
+            [
+              1169,
+              698
+            ],
+            [
+              629,
+              698
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              930,
+              278
+            ],
+            [
+              1077,
+              278
+            ],
+            [
+              1077,
+              472
+            ],
+            [
+              930,
+              472
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              1112,
+              3
+            ],
+            [
+              1364,
+              3
+            ],
+            [
+              1364,
+              357
+            ],
+            [
+              1112,
+              357
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              1337,
+              361
+            ],
+            [
+              1439,
+              361
+            ],
+            [
+              1439,
+              485
+            ],
+            [
+              1337,
+              485
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              1493,
+              10
+            ],
+            [
+              1775,
+              10
+            ],
+            [
+              1775,
+              359
+            ],
+            [
+              1493,
+              359
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              1575,
+              416
+            ],
+            [
+              1694,
+              416
+            ],
+            [
+              1694,
+              507
+            ],
+            [
+              1575,
+              507
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.91
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1831,
+              526
+            ],
+            [
+              1919,
+              526
+            ],
+            [
+              1919,
+              696
+            ],
+            [
+              1831,
+              696
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.91
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1859,
+              141
+            ],
+            [
+              1919,
+              141
+            ],
+            [
+              1919,
+              389
+            ],
+            [
+              1859,
+              389
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 0.64
+        },
+        {
+          "name": "squat_rack_5",
+          "type": "rack",
+          "polygon": [
+            [
+              1866,
+              150
+            ],
+            [
+              1919,
+              150
+            ],
+            [
+              1919,
+              389
+            ],
+            [
+              1866,
+              389
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 0.45
+        }
+      ]
+    },
+    {
+      "start_sec": 1214.214,
+      "end_sec": 1229.229,
+      "zones": []
+    },
+    {
+      "start_sec": 1229.229,
+      "end_sec": 1233.233,
+      "zones": []
+    },
+    {
+      "start_sec": 1233.233,
+      "end_sec": 1244.244,
+      "zones": []
+    },
+    {
+      "start_sec": 1244.244,
+      "end_sec": 1323.323,
+      "zones": [
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              1,
+              7
+            ],
+            [
+              123,
+              7
+            ],
+            [
+              123,
+              374
+            ],
+            [
+              1,
+              374
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 0.9
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              92,
+              297
+            ],
+            [
+              282,
+              297
+            ],
+            [
+              282,
+              539
+            ],
+            [
+              92,
+              539
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              0,
+              564
+            ],
+            [
+              438,
+              564
+            ],
+            [
+              438,
+              821
+            ],
+            [
+              0,
+              821
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              223,
+              5
+            ],
+            [
+              533,
+              5
+            ],
+            [
+              533,
+              361
+            ],
+            [
+              223,
+              361
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              566,
+              312
+            ],
+            [
+              674,
+              312
+            ],
+            [
+              674,
+              445
+            ],
+            [
+              566,
+              445
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.97
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              637,
+              1
+            ],
+            [
+              857,
+              1
+            ],
+            [
+              857,
+              316
+            ],
+            [
+              637,
+              316
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              778,
+              325
+            ],
+            [
+              877,
+              325
+            ],
+            [
+              877,
+              425
+            ],
+            [
+              778,
+              425
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.92
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              955,
+              11
+            ],
+            [
+              1171,
+              11
+            ],
+            [
+              1171,
+              315
+            ],
+            [
+              955,
+              315
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1016,
+              292
+            ],
+            [
+              1374,
+              292
+            ],
+            [
+              1374,
+              589
+            ],
+            [
+              1016,
+              589
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_4",
+          "type": "bench",
+          "polygon": [
+            [
+              1366,
+              231
+            ],
+            [
+              1511,
+              231
+            ],
+            [
+              1511,
+              363
+            ],
+            [
+              1366,
+              363
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.85
+        },
+        {
+          "name": "bench_machine_2",
+          "type": "machine",
+          "polygon": [
+            [
+              1376,
+              302
+            ],
+            [
+              1612,
+              302
+            ],
+            [
+              1612,
+              481
+            ],
+            [
+              1376,
+              481
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.82
+        },
+        {
+          "name": "bench_machine_3",
+          "type": "machine",
+          "polygon": [
+            [
+              1598,
+              286
+            ],
+            [
+              1917,
+              286
+            ],
+            [
+              1917,
+              606
+            ],
+            [
+              1598,
+              606
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.67
+        }
+      ]
+    },
+    {
+      "start_sec": 1323.323,
+      "end_sec": 1334.334,
+      "zones": []
+    },
+    {
+      "start_sec": 1334.334,
+      "end_sec": 1581.582,
+      "zones": [
+        {
+          "name": "lat_pulldown_1",
+          "type": "machine",
+          "polygon": [
+            [
+              244,
+              434
+            ],
+            [
+              446,
+              434
+            ],
+            [
+              446,
+              657
+            ],
+            [
+              244,
+              657
+            ]
+          ],
+          "cls": "lat_pulldown",
+          "seen": 0.98
+        },
+        {
+          "name": "cable_1",
+          "type": "machine",
+          "polygon": [
+            [
+              371,
+              3
+            ],
+            [
+              624,
+              3
+            ],
+            [
+              624,
+              702
+            ],
+            [
+              371,
+              702
+            ]
+          ],
+          "cls": "cable",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              744,
+              0
+            ],
+            [
+              984,
+              0
+            ],
+            [
+              984,
+              338
+            ],
+            [
+              744,
+              338
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              625,
+              487
+            ],
+            [
+              1166,
+              487
+            ],
+            [
+              1166,
+              704
+            ],
+            [
+              625,
+              704
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              932,
+              280
+            ],
+            [
+              1076,
+              280
+            ],
+            [
+              1076,
+              473
+            ],
+            [
+              932,
+              473
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.99
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              1094,
+              7
+            ],
+            [
+              1368,
+              7
+            ],
+            [
+              1368,
+              364
+            ],
+            [
+              1094,
+              364
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              1333,
+              359
+            ],
+            [
+              1439,
+              359
+            ],
+            [
+              1439,
+              493
+            ],
+            [
+              1333,
+              493
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.98
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              1563,
+              395
+            ],
+            [
+              1694,
+              395
+            ],
+            [
+              1694,
+              513
+            ],
+            [
+              1563,
+              513
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.93
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              1493,
+              15
+            ],
+            [
+              1776,
+              15
+            ],
+            [
+              1776,
+              365
+            ],
+            [
+              1493,
+              365
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1829,
+              527
+            ],
+            [
+              1919,
+              527
+            ],
+            [
+              1919,
+              703
+            ],
+            [
+              1829,
+              703
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.95
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1844,
+              140
+            ],
+            [
+              1919,
+              140
+            ],
+            [
+              1919,
+              396
+            ],
+            [
+              1844,
+              396
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 0.65
+        }
+      ]
+    },
+    {
+      "start_sec": 1581.582,
+      "end_sec": 1590.591,
+      "zones": []
+    },
+    {
+      "start_sec": 1590.591,
+      "end_sec": 1592.593,
+      "zones": []
+    },
+    {
+      "start_sec": 1592.593,
+      "end_sec": 1600.601,
+      "zones": []
+    },
+    {
+      "start_sec": 1600.601,
+      "end_sec": 1723.724,
+      "zones": [
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              54,
+              477
+            ],
+            [
+              211,
+              477
+            ],
+            [
+              211,
+              624
+            ],
+            [
+              54,
+              624
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.95
+        },
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              144,
+              101
+            ],
+            [
+              396,
+              101
+            ],
+            [
+              396,
+              453
+            ],
+            [
+              144,
+              453
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              296,
+              417
+            ],
+            [
+              435,
+              417
+            ],
+            [
+              435,
+              567
+            ],
+            [
+              296,
+              567
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.93
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              492,
+              137
+            ],
+            [
+              712,
+              137
+            ],
+            [
+              712,
+              421
+            ],
+            [
+              492,
+              421
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              610,
+              392
+            ],
+            [
+              958,
+              392
+            ],
+            [
+              958,
+              687
+            ],
+            [
+              610,
+              687
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.98
+        },
+        {
+          "name": "bench_machine_2",
+          "type": "machine",
+          "polygon": [
+            [
+              1162,
+              385
+            ],
+            [
+              1408,
+              385
+            ],
+            [
+              1408,
+              614
+            ],
+            [
+              1162,
+              614
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.34
+        },
+        {
+          "name": "lat_pulldown_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1499,
+              378
+            ],
+            [
+              1667,
+              378
+            ],
+            [
+              1667,
+              512
+            ],
+            [
+              1499,
+              512
+            ]
+          ],
+          "cls": "lat_pulldown",
+          "seen": 0.38
+        }
+      ]
+    },
+    {
+      "start_sec": 1723.724,
+      "end_sec": 1729.73,
+      "zones": []
+    },
+    {
+      "start_sec": 1729.73,
+      "end_sec": 1793.794,
+      "zones": [
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              39,
+              424
+            ],
+            [
+              203,
+              424
+            ],
+            [
+              203,
+              578
+            ],
+            [
+              39,
+              578
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.62
+        },
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              124,
+              39
+            ],
+            [
+              365,
+              39
+            ],
+            [
+              365,
+              394
+            ],
+            [
+              124,
+              394
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              289,
+              374
+            ],
+            [
+              418,
+              374
+            ],
+            [
+              418,
+              510
+            ],
+            [
+              289,
+              510
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.75
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              467,
+              75
+            ],
+            [
+              684,
+              75
+            ],
+            [
+              684,
+              362
+            ],
+            [
+              467,
+              362
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              599,
+              324
+            ],
+            [
+              943,
+              324
+            ],
+            [
+              943,
+              628
+            ],
+            [
+              599,
+              628
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.97
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              909,
+              248
+            ],
+            [
+              1029,
+              248
+            ],
+            [
+              1029,
+              404
+            ],
+            [
+              909,
+              404
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.53
+        },
+        {
+          "name": "bench_seat_4",
+          "type": "bench",
+          "polygon": [
+            [
+              1148,
+              316
+            ],
+            [
+              1382,
+              316
+            ],
+            [
+              1382,
+              551
+            ],
+            [
+              1148,
+              551
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.56
+        }
+      ]
+    },
+    {
+      "start_sec": 1793.794,
+      "end_sec": 1844.845,
+      "zones": [
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              1,
+              415
+            ],
+            [
+              132,
+              415
+            ],
+            [
+              132,
+              585
+            ],
+            [
+              1,
+              585
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.84
+        },
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              30,
+              22
+            ],
+            [
+              307,
+              22
+            ],
+            [
+              307,
+              393
+            ],
+            [
+              30,
+              393
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              226,
+              366
+            ],
+            [
+              366,
+              366
+            ],
+            [
+              366,
+              512
+            ],
+            [
+              226,
+              512
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.76
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              402,
+              63
+            ],
+            [
+              642,
+              63
+            ],
+            [
+              642,
+              352
+            ],
+            [
+              402,
+              352
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              534,
+              327
+            ],
+            [
+              910,
+              327
+            ],
+            [
+              910,
+              624
+            ],
+            [
+              534,
+              624
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_2",
+          "type": "machine",
+          "polygon": [
+            [
+              1094,
+              308
+            ],
+            [
+              1325,
+              308
+            ],
+            [
+              1325,
+              539
+            ],
+            [
+              1094,
+              539
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.48
+        }
+      ]
+    },
+    {
+      "start_sec": 1844.845,
+      "end_sec": 1883.884,
+      "zones": [
+        {
+          "name": "lat_pulldown_1",
+          "type": "machine",
+          "polygon": [
+            [
+              0,
+              419
+            ],
+            [
+              108,
+              419
+            ],
+            [
+              108,
+              583
+            ],
+            [
+              0,
+              583
+            ]
+          ],
+          "cls": "lat_pulldown",
+          "seen": 0.84
+        },
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              7,
+              22
+            ],
+            [
+              315,
+              22
+            ],
+            [
+              315,
+              389
+            ],
+            [
+              7,
+              389
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              188,
+              347
+            ],
+            [
+              346,
+              347
+            ],
+            [
+              346,
+              506
+            ],
+            [
+              188,
+              506
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              370,
+              59
+            ],
+            [
+              628,
+              59
+            ],
+            [
+              628,
+              345
+            ],
+            [
+              370,
+              345
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              518,
+              320
+            ],
+            [
+              889,
+              320
+            ],
+            [
+              889,
+              622
+            ],
+            [
+              518,
+              622
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              909,
+              315
+            ],
+            [
+              1083,
+              315
+            ],
+            [
+              1083,
+              476
+            ],
+            [
+              909,
+              476
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.32
+        },
+        {
+          "name": "bench_machine_2",
+          "type": "machine",
+          "polygon": [
+            [
+              1080,
+              301
+            ],
+            [
+              1318,
+              301
+            ],
+            [
+              1318,
+              536
+            ],
+            [
+              1080,
+              536
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.32
+        },
+        {
+          "name": "cable_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1646,
+              27
+            ],
+            [
+              1919,
+              27
+            ],
+            [
+              1919,
+              1079
+            ],
+            [
+              1646,
+              1079
+            ]
+          ],
+          "cls": "cable",
+          "seen": 0.32
+        }
+      ]
+    },
+    {
+      "start_sec": 1883.884,
+      "end_sec": 1927.928,
+      "zones": [
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              0,
+              19
+            ],
+            [
+              228,
+              19
+            ],
+            [
+              228,
+              392
+            ],
+            [
+              0,
+              392
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              116,
+              358
+            ],
+            [
+              260,
+              358
+            ],
+            [
+              260,
+              505
+            ],
+            [
+              116,
+              505
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.32
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              162,
+              366
+            ],
+            [
+              317,
+              366
+            ],
+            [
+              317,
+              512
+            ],
+            [
+              162,
+              512
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.82
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              318,
+              58
+            ],
+            [
+              576,
+              58
+            ],
+            [
+              576,
+              349
+            ],
+            [
+              318,
+              349
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              396,
+              68
+            ],
+            [
+              626,
+              68
+            ],
+            [
+              626,
+              344
+            ],
+            [
+              396,
+              344
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 0.45
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              467,
+              310
+            ],
+            [
+              851,
+              310
+            ],
+            [
+              851,
+              620
+            ],
+            [
+              467,
+              620
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1039,
+              107
+            ],
+            [
+              1236,
+              107
+            ],
+            [
+              1236,
+              353
+            ],
+            [
+              1039,
+              353
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 0.68
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              1056,
+              305
+            ],
+            [
+              1269,
+              305
+            ],
+            [
+              1269,
+              520
+            ],
+            [
+              1056,
+              520
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.91
+        },
+        {
+          "name": "squat_rack_5",
+          "type": "rack",
+          "polygon": [
+            [
+              1180,
+              13
+            ],
+            [
+              1386,
+              13
+            ],
+            [
+              1386,
+              275
+            ],
+            [
+              1180,
+              275
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 0.41
+        },
+        {
+          "name": "bench_seat_4",
+          "type": "bench",
+          "polygon": [
+            [
+              1370,
+              311
+            ],
+            [
+              1491,
+              311
+            ],
+            [
+              1491,
+              400
+            ],
+            [
+              1370,
+              400
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.55
+        },
+        {
+          "name": "cable_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1579,
+              13
+            ],
+            [
+              1919,
+              13
+            ],
+            [
+              1919,
+              1079
+            ],
+            [
+              1579,
+              1079
+            ]
+          ],
+          "cls": "cable",
+          "seen": 0.55
+        }
+      ]
+    },
+    {
+      "start_sec": 1927.928,
+      "end_sec": 1935.936,
+      "zones": []
+    },
+    {
+      "start_sec": 1935.936,
+      "end_sec": 1959.96,
+      "zones": [
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              0,
+              19
+            ],
+            [
+              130,
+              19
+            ],
+            [
+              130,
+              372
+            ],
+            [
+              0,
+              372
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              44,
+              363
+            ],
+            [
+              198,
+              363
+            ],
+            [
+              198,
+              519
+            ],
+            [
+              44,
+              519
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              242,
+              44
+            ],
+            [
+              481,
+              44
+            ],
+            [
+              481,
+              339
+            ],
+            [
+              242,
+              339
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              403,
+              296
+            ],
+            [
+              783,
+              296
+            ],
+            [
+              783,
+              627
+            ],
+            [
+              403,
+              627
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.92
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              792,
+              287
+            ],
+            [
+              984,
+              287
+            ],
+            [
+              984,
+              458
+            ],
+            [
+              792,
+              458
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.5
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              990,
+              294
+            ],
+            [
+              1200,
+              294
+            ],
+            [
+              1200,
+              509
+            ],
+            [
+              990,
+              509
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.67
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              1111,
+              10
+            ],
+            [
+              1310,
+              10
+            ],
+            [
+              1310,
+              291
+            ],
+            [
+              1111,
+              291
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 0.75
+        },
+        {
+          "name": "bench_seat_4",
+          "type": "bench",
+          "polygon": [
+            [
+              1291,
+              286
+            ],
+            [
+              1418,
+              286
+            ],
+            [
+              1418,
+              381
+            ],
+            [
+              1291,
+              381
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.42
+        }
+      ]
+    },
+    {
+      "start_sec": 1959.96,
+      "end_sec": 2110.11,
+      "zones": [
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              0,
+              14
+            ],
+            [
+              152,
+              14
+            ],
+            [
+              152,
+              370
+            ],
+            [
+              0,
+              370
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 0.48
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              15,
+              339
+            ],
+            [
+              188,
+              339
+            ],
+            [
+              188,
+              530
+            ],
+            [
+              15,
+              530
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.81
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              208,
+              30
+            ],
+            [
+              462,
+              30
+            ],
+            [
+              462,
+              334
+            ],
+            [
+              208,
+              334
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 0.92
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              380,
+              290
+            ],
+            [
+              767,
+              290
+            ],
+            [
+              767,
+              608
+            ],
+            [
+              380,
+              608
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.55
+        },
+        {
+          "name": "bench_machine_2",
+          "type": "machine",
+          "polygon": [
+            [
+              391,
+              292
+            ],
+            [
+              771,
+              292
+            ],
+            [
+              771,
+              608
+            ],
+            [
+              391,
+              608
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.47
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              806,
+              287
+            ],
+            [
+              960,
+              287
+            ],
+            [
+              960,
+              449
+            ],
+            [
+              806,
+              449
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.61
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              922,
+              8
+            ],
+            [
+              1159,
+              8
+            ],
+            [
+              1159,
+              322
+            ],
+            [
+              922,
+              322
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 0.41
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              1268,
+              270
+            ],
+            [
+              1395,
+              270
+            ],
+            [
+              1395,
+              400
+            ],
+            [
+              1268,
+              400
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.35
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1316,
+              6
+            ],
+            [
+              1543,
+              6
+            ],
+            [
+              1543,
+              279
+            ],
+            [
+              1316,
+              279
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 0.47
+        },
+        {
+          "name": "cable_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1472,
+              9
+            ],
+            [
+              1915,
+              9
+            ],
+            [
+              1915,
+              1079
+            ],
+            [
+              1472,
+              1079
+            ]
+          ],
+          "cls": "cable",
+          "seen": 0.43
+        }
+      ]
+    },
+    {
+      "start_sec": 2110.11,
+      "end_sec": 2127.127,
+      "zones": []
+    },
+    {
+      "start_sec": 2127.127,
+      "end_sec": 2130.13,
+      "zones": []
+    },
+    {
+      "start_sec": 2130.13,
+      "end_sec": 2141.141,
+      "zones": []
+    },
+    {
+      "start_sec": 2141.141,
+      "end_sec": 2245.245,
+      "zones": [
+        {
+          "name": "lat_pulldown_1",
+          "type": "machine",
+          "polygon": [
+            [
+              0,
+              511
+            ],
+            [
+              219,
+              511
+            ],
+            [
+              219,
+              725
+            ],
+            [
+              0,
+              725
+            ]
+          ],
+          "cls": "lat_pulldown",
+          "seen": 1.0
+        },
+        {
+          "name": "cable_1",
+          "type": "machine",
+          "polygon": [
+            [
+              99,
+              79
+            ],
+            [
+              423,
+              79
+            ],
+            [
+              423,
+              810
+            ],
+            [
+              99,
+              810
+            ]
+          ],
+          "cls": "cable",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              520,
+              77
+            ],
+            [
+              767,
+              77
+            ],
+            [
+              767,
+              412
+            ],
+            [
+              520,
+              412
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              426,
+              564
+            ],
+            [
+              979,
+              564
+            ],
+            [
+              979,
+              776
+            ],
+            [
+              426,
+              776
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              737,
+              366
+            ],
+            [
+              873,
+              366
+            ],
+            [
+              873,
+              551
+            ],
+            [
+              737,
+              551
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              894,
+              80
+            ],
+            [
+              1125,
+              80
+            ],
+            [
+              1125,
+              426
+            ],
+            [
+              894,
+              426
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              1124,
+              409
+            ],
+            [
+              1218,
+              409
+            ],
+            [
+              1218,
+              549
+            ],
+            [
+              1124,
+              549
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.77
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              1313,
+              405
+            ],
+            [
+              1431,
+              405
+            ],
+            [
+              1431,
+              537
+            ],
+            [
+              1313,
+              537
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.98
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              1265,
+              82
+            ],
+            [
+              1493,
+              82
+            ],
+            [
+              1493,
+              420
+            ],
+            [
+              1265,
+              420
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1594,
+              138
+            ],
+            [
+              1848,
+              138
+            ],
+            [
+              1848,
+              447
+            ],
+            [
+              1594,
+              447
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1582,
+              449
+            ],
+            [
+              1919,
+              449
+            ],
+            [
+              1919,
+              782
+            ],
+            [
+              1582,
+              782
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 1.0
+        }
+      ]
+    },
+    {
+      "start_sec": 2245.245,
+      "end_sec": 2253.253,
+      "zones": []
+    },
+    {
+      "start_sec": 2253.253,
+      "end_sec": 2286.286,
+      "zones": [
+        {
+          "name": "cable_1",
+          "type": "machine",
+          "polygon": [
+            [
+              2,
+              64
+            ],
+            [
+              200,
+              64
+            ],
+            [
+              200,
+              865
+            ],
+            [
+              2,
+              865
+            ]
+          ],
+          "cls": "cable",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              263,
+              58
+            ],
+            [
+              547,
+              58
+            ],
+            [
+              547,
+              405
+            ],
+            [
+              263,
+              405
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              203,
+              572
+            ],
+            [
+              787,
+              572
+            ],
+            [
+              787,
+              789
+            ],
+            [
+              203,
+              789
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              519,
+              352
+            ],
+            [
+              677,
+              352
+            ],
+            [
+              677,
+              547
+            ],
+            [
+              519,
+              547
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              675,
+              61
+            ],
+            [
+              912,
+              61
+            ],
+            [
+              912,
+              412
+            ],
+            [
+              675,
+              412
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              795,
+              371
+            ],
+            [
+              915,
+              371
+            ],
+            [
+              915,
+              512
+            ],
+            [
+              795,
+              512
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.56
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              1051,
+              60
+            ],
+            [
+              1259,
+              60
+            ],
+            [
+              1259,
+              396
+            ],
+            [
+              1051,
+              396
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              1105,
+              368
+            ],
+            [
+              1222,
+              368
+            ],
+            [
+              1222,
+              503
+            ],
+            [
+              1105,
+              503
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.94
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1341,
+              113
+            ],
+            [
+              1569,
+              113
+            ],
+            [
+              1569,
+              400
+            ],
+            [
+              1341,
+              400
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1369,
+              394
+            ],
+            [
+              1807,
+              394
+            ],
+            [
+              1807,
+              729
+            ],
+            [
+              1369,
+              729
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_4",
+          "type": "bench",
+          "polygon": [
+            [
+              1547,
+              343
+            ],
+            [
+              1719,
+              343
+            ],
+            [
+              1719,
+              482
+            ],
+            [
+              1547,
+              482
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.5
+        },
+        {
+          "name": "bench_machine_2",
+          "type": "machine",
+          "polygon": [
+            [
+              1792,
+              438
+            ],
+            [
+              1919,
+              438
+            ],
+            [
+              1919,
+              645
+            ],
+            [
+              1792,
+              645
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_5",
+          "type": "bench",
+          "polygon": [
+            [
+              1819,
+              324
+            ],
+            [
+              1919,
+              324
+            ],
+            [
+              1919,
+              486
+            ],
+            [
+              1819,
+              486
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.69
+        }
+      ]
+    },
+    {
+      "start_sec": 2286.286,
+      "end_sec": 2430.43,
+      "zones": [
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              174,
+              40
+            ],
+            [
+              486,
+              40
+            ],
+            [
+              486,
+              395
+            ],
+            [
+              174,
+              395
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              140,
+              567
+            ],
+            [
+              741,
+              567
+            ],
+            [
+              741,
+              785
+            ],
+            [
+              140,
+              785
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              467,
+              353
+            ],
+            [
+              621,
+              353
+            ],
+            [
+              621,
+              541
+            ],
+            [
+              467,
+              541
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              599,
+              40
+            ],
+            [
+              858,
+              40
+            ],
+            [
+              858,
+              402
+            ],
+            [
+              599,
+              402
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              778,
+              363
+            ],
+            [
+              881,
+              363
+            ],
+            [
+              881,
+              504
+            ],
+            [
+              778,
+              504
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.92
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              984,
+              43
+            ],
+            [
+              1208,
+              43
+            ],
+            [
+              1208,
+              380
+            ],
+            [
+              984,
+              380
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              1059,
+              336
+            ],
+            [
+              1177,
+              336
+            ],
+            [
+              1177,
+              486
+            ],
+            [
+              1059,
+              486
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.89
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1279,
+              93
+            ],
+            [
+              1506,
+              93
+            ],
+            [
+              1506,
+              380
+            ],
+            [
+              1279,
+              380
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1310,
+              375
+            ],
+            [
+              1729,
+              375
+            ],
+            [
+              1729,
+              704
+            ],
+            [
+              1310,
+              704
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.99
+        },
+        {
+          "name": "bench_seat_4",
+          "type": "bench",
+          "polygon": [
+            [
+              1488,
+              326
+            ],
+            [
+              1666,
+              326
+            ],
+            [
+              1666,
+              464
+            ],
+            [
+              1488,
+              464
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.83
+        },
+        {
+          "name": "bench_seat_5",
+          "type": "bench",
+          "polygon": [
+            [
+              1732,
+              310
+            ],
+            [
+              1872,
+              310
+            ],
+            [
+              1872,
+              460
+            ],
+            [
+              1732,
+              460
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.97
+        },
+        {
+          "name": "bench_machine_2",
+          "type": "machine",
+          "polygon": [
+            [
+              1727,
+              417
+            ],
+            [
+              1919,
+              417
+            ],
+            [
+              1919,
+              615
+            ],
+            [
+              1727,
+              615
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.97
+        }
+      ]
+    },
+    {
+      "start_sec": 2430.43,
+      "end_sec": 2446.446,
+      "zones": [
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              124,
+              30
+            ],
+            [
+              455,
+              30
+            ],
+            [
+              455,
+              388
+            ],
+            [
+              124,
+              388
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              97,
+              564
+            ],
+            [
+              711,
+              564
+            ],
+            [
+              711,
+              784
+            ],
+            [
+              97,
+              784
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              426,
+              347
+            ],
+            [
+              589,
+              347
+            ],
+            [
+              589,
+              540
+            ],
+            [
+              426,
+              540
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              561,
+              32
+            ],
+            [
+              823,
+              32
+            ],
+            [
+              823,
+              395
+            ],
+            [
+              561,
+              395
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              750,
+              354
+            ],
+            [
+              850,
+              354
+            ],
+            [
+              850,
+              492
+            ],
+            [
+              750,
+              492
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              949,
+              40
+            ],
+            [
+              1168,
+              40
+            ],
+            [
+              1168,
+              374
+            ],
+            [
+              949,
+              374
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              1025,
+              323
+            ],
+            [
+              1146,
+              323
+            ],
+            [
+              1146,
+              468
+            ],
+            [
+              1025,
+              468
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1251,
+              87
+            ],
+            [
+              1469,
+              87
+            ],
+            [
+              1469,
+              370
+            ],
+            [
+              1251,
+              370
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1276,
+              359
+            ],
+            [
+              1701,
+              359
+            ],
+            [
+              1701,
+              685
+            ],
+            [
+              1276,
+              685
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_4",
+          "type": "bench",
+          "polygon": [
+            [
+              1434,
+              303
+            ],
+            [
+              1610,
+              303
+            ],
+            [
+              1610,
+              441
+            ],
+            [
+              1434,
+              441
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.88
+        },
+        {
+          "name": "bench_seat_5",
+          "type": "bench",
+          "polygon": [
+            [
+              1675,
+              299
+            ],
+            [
+              1834,
+              299
+            ],
+            [
+              1834,
+              460
+            ],
+            [
+              1675,
+              460
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.88
+        },
+        {
+          "name": "bench_machine_2",
+          "type": "machine",
+          "polygon": [
+            [
+              1691,
+              398
+            ],
+            [
+              1919,
+              398
+            ],
+            [
+              1919,
+              608
+            ],
+            [
+              1691,
+              608
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.88
+        }
+      ]
+    },
+    {
+      "start_sec": 2446.446,
+      "end_sec": 2532.533,
+      "zones": [
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              94,
+              8
+            ],
+            [
+              431,
+              8
+            ],
+            [
+              431,
+              385
+            ],
+            [
+              94,
+              385
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              76,
+              558
+            ],
+            [
+              691,
+              558
+            ],
+            [
+              691,
+              780
+            ],
+            [
+              76,
+              780
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              407,
+              337
+            ],
+            [
+              569,
+              337
+            ],
+            [
+              569,
+              536
+            ],
+            [
+              407,
+              536
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.98
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              540,
+              18
+            ],
+            [
+              800,
+              18
+            ],
+            [
+              800,
+              387
+            ],
+            [
+              540,
+              387
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              726,
+              339
+            ],
+            [
+              831,
+              339
+            ],
+            [
+              831,
+              483
+            ],
+            [
+              726,
+              483
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.6
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              936,
+              30
+            ],
+            [
+              1150,
+              30
+            ],
+            [
+              1150,
+              358
+            ],
+            [
+              936,
+              358
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              996,
+              317
+            ],
+            [
+              1126,
+              317
+            ],
+            [
+              1126,
+              460
+            ],
+            [
+              996,
+              460
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.95
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1225,
+              73
+            ],
+            [
+              1438,
+              73
+            ],
+            [
+              1438,
+              361
+            ],
+            [
+              1225,
+              361
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1259,
+              346
+            ],
+            [
+              1657,
+              346
+            ],
+            [
+              1657,
+              676
+            ],
+            [
+              1259,
+              676
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.95
+        },
+        {
+          "name": "bench_seat_4",
+          "type": "bench",
+          "polygon": [
+            [
+              1429,
+              297
+            ],
+            [
+              1607,
+              297
+            ],
+            [
+              1607,
+              433
+            ],
+            [
+              1429,
+              433
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.49
+        },
+        {
+          "name": "bench_seat_5",
+          "type": "bench",
+          "polygon": [
+            [
+              1660,
+              295
+            ],
+            [
+              1810,
+              295
+            ],
+            [
+              1810,
+              442
+            ],
+            [
+              1660,
+              442
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.58
+        },
+        {
+          "name": "bench_machine_2",
+          "type": "machine",
+          "polygon": [
+            [
+              1653,
+              379
+            ],
+            [
+              1919,
+              379
+            ],
+            [
+              1919,
+              583
+            ],
+            [
+              1653,
+              583
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.72
+        }
+      ]
+    },
+    {
+      "start_sec": 2532.533,
+      "end_sec": 2590.591,
+      "zones": [
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              65,
+              9
+            ],
+            [
+              412,
+              9
+            ],
+            [
+              412,
+              379
+            ],
+            [
+              65,
+              379
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              43,
+              559
+            ],
+            [
+              664,
+              559
+            ],
+            [
+              664,
+              777
+            ],
+            [
+              43,
+              777
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              377,
+              337
+            ],
+            [
+              548,
+              337
+            ],
+            [
+              548,
+              533
+            ],
+            [
+              377,
+              533
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              517,
+              14
+            ],
+            [
+              788,
+              14
+            ],
+            [
+              788,
+              384
+            ],
+            [
+              517,
+              384
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              702,
+              332
+            ],
+            [
+              793,
+              332
+            ],
+            [
+              793,
+              466
+            ],
+            [
+              702,
+              466
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.55
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              909,
+              24
+            ],
+            [
+              1117,
+              24
+            ],
+            [
+              1117,
+              351
+            ],
+            [
+              909,
+              351
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              985,
+              309
+            ],
+            [
+              1098,
+              309
+            ],
+            [
+              1098,
+              450
+            ],
+            [
+              985,
+              450
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.93
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1202,
+              68
+            ],
+            [
+              1410,
+              68
+            ],
+            [
+              1410,
+              350
+            ],
+            [
+              1202,
+              350
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1239,
+              350
+            ],
+            [
+              1686,
+              350
+            ],
+            [
+              1686,
+              669
+            ],
+            [
+              1239,
+              669
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.93
+        },
+        {
+          "name": "bench_seat_4",
+          "type": "bench",
+          "polygon": [
+            [
+              1402,
+              306
+            ],
+            [
+              1579,
+              306
+            ],
+            [
+              1579,
+              439
+            ],
+            [
+              1402,
+              439
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.38
+        },
+        {
+          "name": "bench_seat_5",
+          "type": "bench",
+          "polygon": [
+            [
+              1645,
+              287
+            ],
+            [
+              1797,
+              287
+            ],
+            [
+              1797,
+              425
+            ],
+            [
+              1645,
+              425
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.55
+        },
+        {
+          "name": "bench_machine_2",
+          "type": "machine",
+          "polygon": [
+            [
+              1662,
+              368
+            ],
+            [
+              1919,
+              368
+            ],
+            [
+              1919,
+              575
+            ],
+            [
+              1662,
+              575
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.76
+        }
+      ]
+    },
+    {
+      "start_sec": 2590.591,
+      "end_sec": 2597.598,
+      "zones": []
+    },
+    {
+      "start_sec": 2597.598,
+      "end_sec": 3477.477,
+      "zones": [
+        {
+          "name": "cable_1",
+          "type": "machine",
+          "polygon": [
+            [
+              4,
+              8
+            ],
+            [
+              278,
+              8
+            ],
+            [
+              278,
+              792
+            ],
+            [
+              4,
+              792
+            ]
+          ],
+          "cls": "cable",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              346,
+              3
+            ],
+            [
+              638,
+              3
+            ],
+            [
+              638,
+              358
+            ],
+            [
+              346,
+              358
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              266,
+              529
+            ],
+            [
+              860,
+              529
+            ],
+            [
+              860,
+              745
+            ],
+            [
+              266,
+              745
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 0.96
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              588,
+              319
+            ],
+            [
+              747,
+              319
+            ],
+            [
+              747,
+              520
+            ],
+            [
+              588,
+              520
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.67
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              603,
+              327
+            ],
+            [
+              749,
+              327
+            ],
+            [
+              749,
+              519
+            ],
+            [
+              603,
+              519
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.32
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              749,
+              10
+            ],
+            [
+              997,
+              10
+            ],
+            [
+              997,
+              373
+            ],
+            [
+              749,
+              373
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              1120,
+              13
+            ],
+            [
+              1342,
+              13
+            ],
+            [
+              1342,
+              355
+            ],
+            [
+              1120,
+              355
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              1194,
+              313
+            ],
+            [
+              1315,
+              313
+            ],
+            [
+              1315,
+              455
+            ],
+            [
+              1194,
+              455
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.98
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1430,
+              73
+            ],
+            [
+              1663,
+              73
+            ],
+            [
+              1663,
+              364
+            ],
+            [
+              1430,
+              364
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1448,
+              366
+            ],
+            [
+              1913,
+              366
+            ],
+            [
+              1913,
+              711
+            ],
+            [
+              1448,
+              711
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.95
+        }
+      ]
+    },
+    {
+      "start_sec": 3477.477,
+      "end_sec": 3483.483,
+      "zones": []
+    },
+    {
+      "start_sec": 3483.483,
+      "end_sec": 3487.487,
+      "zones": []
+    },
+    {
+      "start_sec": 3487.487,
+      "end_sec": 3494.494,
+      "zones": []
+    },
+    {
+      "start_sec": 3494.494,
+      "end_sec": 3500.501,
+      "zones": []
+    },
+    {
+      "start_sec": 3500.501,
+      "end_sec": 3509.51,
+      "zones": []
+    },
+    {
+      "start_sec": 3509.51,
+      "end_sec": 3555.556,
+      "zones": [
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              47,
+              84
+            ],
+            [
+              367,
+              84
+            ],
+            [
+              367,
+              448
+            ],
+            [
+              47,
+              448
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              6,
+              613
+            ],
+            [
+              643,
+              613
+            ],
+            [
+              643,
+              852
+            ],
+            [
+              6,
+              852
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              357,
+              422
+            ],
+            [
+              503,
+              422
+            ],
+            [
+              503,
+              608
+            ],
+            [
+              357,
+              608
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.91
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              497,
+              86
+            ],
+            [
+              760,
+              86
+            ],
+            [
+              760,
+              449
+            ],
+            [
+              497,
+              449
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              888,
+              96
+            ],
+            [
+              1085,
+              96
+            ],
+            [
+              1085,
+              421
+            ],
+            [
+              888,
+              421
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              968,
+              373
+            ],
+            [
+              1082,
+              373
+            ],
+            [
+              1082,
+              515
+            ],
+            [
+              968,
+              515
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1172,
+              136
+            ],
+            [
+              1379,
+              136
+            ],
+            [
+              1379,
+              418
+            ],
+            [
+              1172,
+              418
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1211,
+              404
+            ],
+            [
+              1616,
+              404
+            ],
+            [
+              1616,
+              724
+            ],
+            [
+              1211,
+              724
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              1370,
+              358
+            ],
+            [
+              1522,
+              358
+            ],
+            [
+              1522,
+              489
+            ],
+            [
+              1370,
+              489
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_4",
+          "type": "bench",
+          "polygon": [
+            [
+              1611,
+              344
+            ],
+            [
+              1754,
+              344
+            ],
+            [
+              1754,
+              488
+            ],
+            [
+              1611,
+              488
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.74
+        },
+        {
+          "name": "bench_machine_2",
+          "type": "machine",
+          "polygon": [
+            [
+              1604,
+              429
+            ],
+            [
+              1898,
+              429
+            ],
+            [
+              1898,
+              632
+            ],
+            [
+              1604,
+              632
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 0.91
+        }
+      ]
+    },
+    {
+      "start_sec": 3555.556,
+      "end_sec": 3564.565,
+      "zones": []
+    },
+    {
+      "start_sec": 3564.565,
+      "end_sec": 3578.579,
+      "zones": [
+        {
+          "name": "cable_1",
+          "type": "machine",
+          "polygon": [
+            [
+              2,
+              27
+            ],
+            [
+              206,
+              27
+            ],
+            [
+              206,
+              833
+            ],
+            [
+              2,
+              833
+            ]
+          ],
+          "cls": "cable",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              260,
+              29
+            ],
+            [
+              549,
+              29
+            ],
+            [
+              549,
+              378
+            ],
+            [
+              260,
+              378
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              199,
+              534
+            ],
+            [
+              792,
+              534
+            ],
+            [
+              792,
+              763
+            ],
+            [
+              199,
+              763
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              534,
+              348
+            ],
+            [
+              673,
+              348
+            ],
+            [
+              673,
+              535
+            ],
+            [
+              534,
+              535
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              674,
+              29
+            ],
+            [
+              914,
+              29
+            ],
+            [
+              914,
+              387
+            ],
+            [
+              674,
+              387
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              1052,
+              33
+            ],
+            [
+              1265,
+              33
+            ],
+            [
+              1265,
+              368
+            ],
+            [
+              1052,
+              368
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              1121,
+              327
+            ],
+            [
+              1238,
+              327
+            ],
+            [
+              1238,
+              462
+            ],
+            [
+              1121,
+              462
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1345,
+              85
+            ],
+            [
+              1575,
+              85
+            ],
+            [
+              1575,
+              367
+            ],
+            [
+              1345,
+              367
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1374,
+              374
+            ],
+            [
+              1834,
+              374
+            ],
+            [
+              1834,
+              702
+            ],
+            [
+              1374,
+              702
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              1555,
+              322
+            ],
+            [
+              1726,
+              322
+            ],
+            [
+              1726,
+              463
+            ],
+            [
+              1555,
+              463
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        }
+      ]
+    },
+    {
+      "start_sec": 3578.579,
+      "end_sec": 3586.587,
+      "zones": []
+    },
+    {
+      "start_sec": 3586.587,
+      "end_sec": 3631.031,
+      "zones": [
+        {
+          "name": "squat_rack_1",
+          "type": "rack",
+          "polygon": [
+            [
+              53,
+              44
+            ],
+            [
+              371,
+              44
+            ],
+            [
+              371,
+              393
+            ],
+            [
+              53,
+              393
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "lat_pulldown_1",
+          "type": "machine",
+          "polygon": [
+            [
+              137,
+              324
+            ],
+            [
+              299,
+              324
+            ],
+            [
+              299,
+              458
+            ],
+            [
+              137,
+              458
+            ]
+          ],
+          "cls": "lat_pulldown",
+          "seen": 0.36
+        },
+        {
+          "name": "seated_row_1",
+          "type": "machine",
+          "polygon": [
+            [
+              13,
+              584
+            ],
+            [
+              656,
+              584
+            ],
+            [
+              656,
+              807
+            ],
+            [
+              13,
+              807
+            ]
+          ],
+          "cls": "seated_row",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_1",
+          "type": "bench",
+          "polygon": [
+            [
+              370,
+              368
+            ],
+            [
+              523,
+              368
+            ],
+            [
+              523,
+              558
+            ],
+            [
+              370,
+              558
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.95
+        },
+        {
+          "name": "squat_rack_2",
+          "type": "rack",
+          "polygon": [
+            [
+              506,
+              42
+            ],
+            [
+              769,
+              42
+            ],
+            [
+              769,
+              399
+            ],
+            [
+              506,
+              399
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_3",
+          "type": "rack",
+          "polygon": [
+            [
+              906,
+              47
+            ],
+            [
+              1106,
+              47
+            ],
+            [
+              1106,
+              376
+            ],
+            [
+              906,
+              376
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_2",
+          "type": "bench",
+          "polygon": [
+            [
+              978,
+              333
+            ],
+            [
+              1087,
+              333
+            ],
+            [
+              1087,
+              474
+            ],
+            [
+              978,
+              474
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 1.0
+        },
+        {
+          "name": "squat_rack_4",
+          "type": "rack",
+          "polygon": [
+            [
+              1189,
+              94
+            ],
+            [
+              1398,
+              94
+            ],
+            [
+              1398,
+              383
+            ],
+            [
+              1189,
+              383
+            ]
+          ],
+          "cls": "squat_rack",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_3",
+          "type": "bench",
+          "polygon": [
+            [
+              1383,
+              318
+            ],
+            [
+              1534,
+              318
+            ],
+            [
+              1534,
+              452
+            ],
+            [
+              1383,
+              452
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.95
+        },
+        {
+          "name": "bench_machine_1",
+          "type": "machine",
+          "polygon": [
+            [
+              1221,
+              362
+            ],
+            [
+              1698,
+              362
+            ],
+            [
+              1698,
+              685
+            ],
+            [
+              1221,
+              685
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 1.0
+        },
+        {
+          "name": "bench_seat_4",
+          "type": "bench",
+          "polygon": [
+            [
+              1618,
+              300
+            ],
+            [
+              1748,
+              300
+            ],
+            [
+              1748,
+              442
+            ],
+            [
+              1618,
+              442
+            ]
+          ],
+          "cls": "bench_seat",
+          "seen": 0.32
+        },
+        {
+          "name": "bench_machine_2",
+          "type": "machine",
+          "polygon": [
+            [
+              1622,
+              399
+            ],
+            [
+              1916,
+              399
+            ],
+            [
+              1916,
+              597
+            ],
+            [
+              1622,
+              597
+            ]
+          ],
+          "cls": "bench_machine",
+          "seen": 1.0
+        }
+      ]
+    }
+  ]
+}
