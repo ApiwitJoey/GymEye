@@ -3,3 +3,9 @@ outputs/
 weights/*.pt
 *.pt
 __pycache__/
+
+# AI Agent
+.claude/
+graphify-out/
+configs/zones_test.json
+notebook/output/zones_auto/
