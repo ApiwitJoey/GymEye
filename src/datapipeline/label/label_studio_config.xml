@@ -1,0 +1,30 @@
+<!--
+  Label Studio labeling config for gym equipment boxes (option C).
+  Paste into: Project > Settings > Labeling Interface > Code.
+
+  Group -> ZoneType (zones.py):
+    rack    : squat_rack, dumbbell_rack                -> RACK
+    bench   : bench_seat                               -> BENCH
+    machine : cable, seated_row, bench_machine,
+              lat_pulldown, leg_machine                -> MACHINE
+    etc     : dumbbell, barbell                        -> not a zone (objects for step 5)
+
+  Keep this order: YOLO export numbers classes by it.
+  dumbbell / barbell are in the list now so class ids never change,
+  but are not labeled in this round.
+-->
+<View>
+  <Image name="image" value="$image" zoom="true" zoomControl="true" rotateControl="false"/>
+  <RectangleLabels name="label" toName="image" strokeWidth="2" opacity="0.3">
+    <Label value="squat_rack"    background="#e6194b" hotkey="1"/>
+    <Label value="dumbbell_rack" background="#f58231" hotkey="2"/>
+    <Label value="bench_seat"    background="#911eb4" hotkey="3"/>
+    <Label value="cable"         background="#3cb44b" hotkey="4"/>
+    <Label value="seated_row"    background="#4363d8" hotkey="5"/>
+    <Label value="bench_machine" background="#ffe119" hotkey="6"/>
+    <Label value="lat_pulldown"  background="#42d4f4" hotkey="7"/>
+    <Label value="leg_machine"   background="#000075" hotkey="8"/>
+    <Label value="dumbbell"      background="#a9a9a9" hotkey="9"/>
+    <Label value="barbell"       background="#808000" hotkey="0"/>
+  </RectangleLabels>
+</View>
